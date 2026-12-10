@@ -1,16 +1,17 @@
-<div align="center">
+# Symphony of Stars ゲーム資料
 
-# GAMEMINA CHRONICLE ─ 星々の交響曲
+## 対象
 
-**Eternal Dominion Universe をなぞる、本格ファンタジーRPG (PWA)**
+Eternal Dominion Universe を題材とするロールプレイングゲームです。実装、ゲームデータ、検証手順を収録します。
+
+**Eternal Dominion Universe をなぞる、ファンタジーRPG (PWA)**
 
 *Symphony of Stars ─ A full-scale retro RPG tracing the EDU universe*
 
 `10 CHAPTERS` · `23 HAND-CRAFTED MAPS` · `8 PARTY MEMBERS` · `20+ BOSSES` · `119 ENEMY KINDS FROM 17 SPRITES` · `OFFLINE PWA` · `BUILT-IN QA`
 
-[![QA](https://github.com/gentaron/gamemina/actions/workflows/test.yml/badge.svg)](https://github.com/gentaron/gamemina/actions/workflows/test.yml)
+[![QA](https://github.com/gentaron/symphony-of-stars-game/actions/workflows/test.yml/badge.svg)](https://github.com/gentaron/symphony-of-stars-game/actions/workflows/test.yml)
 
-</div>
 
 ---
 
@@ -18,7 +19,7 @@
 
 ### 概要
 
-**GAMEMINA CHRONICLE** は、[gentaron/edutext](https://github.com/gentaron/edutext) の世界設定 **Eternal Dominion Universe (EDU)** を舞台にした、ファイナルファンタジー風の王道ターン制RPGです。
+**GAMEMINA CHRONICLE** は、[edutext](https://github.com/gentaron/edutext) の世界設定 **Eternal Dominion Universe (EDU)** を舞台にした、ファイナルファンタジー風の王道ターン制RPGです。
 
 E暦528年。歴史の継ぎ目から「歪み」が漏れ始めた世界を修復するため、レイラ率いるパーティが **時空の回廊〈リミナル・フォージ〉** から10の時代を巡る──EDUの年表（E318 → E528）をなぞる全10章+プロローグ+エピローグの長編ストーリー。
 
@@ -61,7 +62,7 @@ E暦528年。歴史の継ぎ目から「歪み」が漏れ始めた世界を修�
 
 ### 内蔵テスト環境（自動バグチェック）
 
-本作は **世界最高峰の品質保証レイヤーをゲーム本体に内蔵** しています。全48項目以上の検証が push のたびに自動実行され、破損は CI で即座に検出されます。
+本作は **の品質保証レイヤーをゲーム本体に内蔵** しています。全48項目以上の検証が push のたびに自動実行され、破損は CI で即座に検出されます。
 
 | レイヤー | 実行環境 | 内容 |
 |---------|---------|------|
@@ -86,10 +87,9 @@ E暦528年。歴史の継ぎ目から「歪み」が漏れ始めた世界を修�
 # ローカルで実行（Node 18+）
 npm test
 ```
-
 ### 起動方法
 
-[**ゲームを起動**](https://gentaron.github.io/gamemina/) ※GitHub Pages有効化後
+[**ゲームを起動**](https://gentaron.github.io/symphony-of-stars-game/) ※GitHub Pages有効化後
 
 1. ブラウザで `index.html` を開くだけ（ビルド不要）
 2. 「インストール」ボタン or ブラウザメニューから **ホーム画面に追加** でアプリ化
@@ -135,23 +135,22 @@ gamemina/
 ├── tests/run.mjs           # Node CLI ランナー（CI が実行）
 └── .github/workflows/      # 自動バグチェック CI
 ```
-
 ### 関連リポジトリ
 
 | Repo | 説明 |
 |------|------|
-| [gentaron/edutext](https://github.com/gentaron/edutext) | EDU世界観のロア原典（本作のストーリー原作） |
+| [edutext](https://github.com/gentaron/edutext) | EDU世界観のロア原典（本作のストーリー原作） |
 
 ## English
 
-**GAMEMINA CHRONICLE** is a Final-Fantasy-style turn-based RPG based on the **Eternal Dominion Universe (EDU)** lore from [gentaron/edutext](https://github.com/gentaron/edutext).
+**GAMEMINA CHRONICLE** is a Final-Fantasy-style turn-based RPG based on the **Eternal Dominion Universe (EDU)** lore from [edutext](https://github.com/gentaron/edutext).
 
 - 10-chapter epic tracing the EDU timeline (E318 → E528) through a time-gate hub "Liminal Forge"
 - 8 playable characters (Layla, Gentaro, Mina, Jen, Ayaka, Myu, Iris, Casteria), 4 in battle
 - Lore-faithful boss battles: Executor, Titan Rex, Celia, Ronan Arthur, Slime Core / Slime Woman, Grim Dalgos, Vaeron Deaxus, Fiona, Golden Venom, Possessed Ken, Minotaur Lv230, Abyssal Reais, Omega-Ulyssis, and the first DIANA
 - Hidden superboss: Lv1008 Succubus / post-clear Celia duel
 - Procedural chiptune (WebAudio), pixel-art rendering, zero build step
-- Character portraits are **URL-indexed** from [gentaron/image](https://github.com/gentaron/image) (dialogue, battle cut-ins, menu, in-game cast gallery) with runtime service-worker caching for offline play
+- Character portraits are **URL-indexed** from [image](https://github.com/gentaron/image) (dialogue, battle cut-ins, menu, in-game cast gallery) with runtime service-worker caching for offline play
 - Full offline PWA: service worker precache, installable, localStorage saves + export codes
 - **23 hand-crafted maps (v3)**: two areas per chapter, visible field bosses, seal gimmicks, minimap (Q), area banners
 - **Variant Forge**: 102 derived enemies generated at boot from 17 base sprites (palette-ramp recolour + stat/skill/weakness affixes), a 14% chance per encounter slot, and a bestiary page (`codex.html`) drawn from the same data
@@ -165,4 +164,4 @@ gamemina/
 
 ---
 
-*Original lore & characters: Eternal Dominion Universe (EDU) by gentaron*
+*Original lore & characters: Eternal Dominion Universe (EDU) *
